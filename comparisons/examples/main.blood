@@ -1,0 +1,60 @@
+namespace compare
+
+// Go: if err != nil { return err }
+// Rust: let n = parse(s)?;
+pub fn double_parsed(s: str) -> i64 fails { std.Malformed, std.Overflow } {
+    let n = std.num.parse_i64(s)?
+    n * 2
+}
+
+// Go: for i, v := range xs
+// Rust: for (i, v) in xs.iter().enumerate()
+pub fn sum(xs: [i64]) -> i64 {
+    let total: i64 = 0
+    for x in xs { total += x }
+    total
+}
+
+// Go: map[string]int
+// Rust: HashMap<String, u64>
+pub fn count_words(text: str) -> Map<str, u64> {
+    let counts: Map<str, u64> = Map.new()
+    for w in text.split_whitespace() {
+        counts.insert(w.clone(), (counts.get(w) ?? 0) + 1)
+    }
+    counts
+}
+
+pub enum Shape {
+    Circle(f64)
+    Square(f64)
+}
+
+// Go: type switch
+// Rust: match
+pub fn area(s: Shape) -> f64 {
+    match s {
+        .Circle(r) => 3.141592653589793 * r * r,
+        .Square(a) => a * a,
+    }
+}
+
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out("compare examples\n")?
+}
+
+test "parse and double" {
+    assert double_parsed("21")? == 42
+    let bad: Option<i64> = try double_parsed("x")
+    assert bad is .None
+}
+
+test "sum and count" {
+    assert sum([1, 2, 3]) == 6
+    let c = count_words("a b a")
+    assert (c.get("a") ?? 0) == 2
+}
+
+test "match shapes" {
+    assert area(.Square(3.0)) == 9.0
+}

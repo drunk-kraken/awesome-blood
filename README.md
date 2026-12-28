@@ -98,7 +98,7 @@ Free, MIT-licensed, tested with Blood v0.0.25:
 - **[blood-deploy-templates](https://github.com/drunk-kraken/blood-deploy-templates)**: Docker image, Fly.io config, static WebAssembly site for Vercel, and a GitHub Actions workflow for Blood.
 - **[blood-tui-starter](https://github.com/drunk-kraken/blood-tui-starter)**: terminal task list on the `tui` package, with headless tests.
 - **[blood-snippets](https://github.com/drunk-kraken/blood-snippets)**: 17 editor snippets for VS Code, Cursor and Neovim.
-- **[blood-vs](https://github.com/drunk-kraken/blood-vs)**: Blood vs Go and Blood vs Rust, side by side.
+- **[Blood vs Go and Blood vs Rust](comparisons/)**: side-by-side comparisons with tested Blood examples (unofficial).
 
 ## Blood by Example: free examples
 
