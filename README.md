@@ -83,6 +83,7 @@ Know a good Blood resource? Open an issue or a pull request.
 
 ## Free from The Drunk Kraken
 
+- **[Angiogen](https://github.com/drunk-kraken/angiogen)**: a slime mold grown in Blood. Tens of thousands of agents simulated and rendered in a ~47 KB WebAssembly module, with genomes you swap using `provide`. [Play it in your browser](https://drunk-kraken.github.io/angiogen/).
 - **[AGENTS.md Lite](free/AGENTS.md)**: short Blood rules for coding agents (Claude Code, Cursor, opencode, Codex and others). Copy it to the root of your Blood project as `AGENTS.md` so your agent stops writing Rust-flavored Blood. Also available on [Whop](https://whop.com/checkout/plan_YLwKF7F8r0CVO) at no cost.
 - **[blood-docs-mcp](mcp/)**: a free, dependency-free MCP server (Node.js 18+, stdio, MIT) that lets your AI agent search the free tested examples and the rules file instead of guessing Blood syntax. Install instructions for Claude, Cursor and opencode are in [mcp/README.md](mcp/README.md).
 - **[Blood by Example](https://drunk-kraken.github.io/blood-by-example/)**: the website, with 37 tested example pages and 5 tutorials.
