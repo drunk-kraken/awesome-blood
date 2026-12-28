@@ -1,0 +1,17 @@
+{
+  "name": "blood-docs-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial MCP server that lets AI agents search tested Blood v0.0.25 recipes and reference notes. By The Drunk Kraken.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "blood-docs-mcp": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

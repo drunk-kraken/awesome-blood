@@ -1,0 +1,17 @@
+{
+ "E01": "Reversing a string in Blood by bytes would break multi-byte characters such as accents. Iterate Unicode scalars with chars(), collect them, reverse the list and join it back.",
+ "E05": "Use Map<str, u64>. lookup returns an Option, and ?? supplies 0 for a new word.",
+ "E11": "std.num.parse_i64 fails with std.Malformed or std.Overflow. Propagate with ? to stop at the first bad token.",
+ "E16": "std.sys.Fs.read_text reads a whole file and fails with IoError or Malformed. Functions that use it declare needs { std.sys.Fs }.",
+ "E19": "std.sys.Stdio.read_in appends to a Bytes buffer and returns 0 at end of input. Convert the buffer to text with to_str().",
+ "E20": "std.sys.Env.var returns Option<str>. Use ?? for a default. Tests can set variables with std.sys.Env.Test.",
+ "E21": "Derive std.Json on a struct to get encoding and decoding. decode checks the JSON against the struct and fails with std.json.Bad.",
+ "E22": "The csv package reads records, including quoted fields with commas. It is a dependency, declared in package.blood.",
+ "E24": "The regex package compiles a Matcher. captures_all returns every match, and text(hay, 0) gives the matched text.",
+ "E26": "Errors are ordinary enums. A function declares fails { ParseProblem }, raises with fail, and callers recover with try/catch.",
+ "E27": "Declare a service for the dependency and provide a fake layer in tests. Production code can use the default layer.",
+ "E28": "all { ... } runs branches concurrently and returns a tuple. Task code declares needs { std.tasks.Tasks }.",
+ "E30": "The standard library includes a cli package. Derive cli.Command on a struct to describe flags and positional arguments, then parse std.os.args().",
+ "E31": "The http package derives routes and a typed client from a service. The store is an in-memory list protected by a mutex, and tests run over loopback without opening a socket.",
+ "E34": "Go returns (T, error) and checks err != nil. Blood functions declare fails { E }, raise with fail, and callers use ?, ?? or try/catch."
+}

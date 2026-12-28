@@ -1,0 +1,15 @@
+import { loadDocs, search, callTool } from "./src/lib.mjs";
+import assert from "node:assert/strict";
+const docs = loadDocs();
+assert.equal(docs.filter(d => d.kind === "recipe").length, 15);
+const csv = search(docs, "parse csv");
+assert.ok(csv.length > 0 && csv.some(r => r.id === "E22"), JSON.stringify(csv));
+const file = search(docs, "read file");
+assert.ok(file.some(r => r.id === "E16"), JSON.stringify(file));
+const got = callTool(docs, "get_blood_doc", { id: "e21" });
+assert.equal(got.kind, "recipe");
+assert.match(got.body, /std\.json/);
+assert.throws(() => callTool(docs, "get_blood_doc", { id: "nope" }));
+const list = callTool(docs, "list_blood_recipes", {});
+assert.equal(list.count, 15);
+console.log("docs", docs.length, "csv top", csv[0].id, "file top", file[0].id);
