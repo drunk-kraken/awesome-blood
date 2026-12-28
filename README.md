@@ -94,7 +94,7 @@ Know a good Blood resource? Open an issue or a pull request.
 Free, MIT-licensed, tested with Blood v0.0.25:
 
 - **[blood-docs](https://github.com/drunk-kraken/blood-docs)**: generate API docs for a Blood package as Markdown, HTML and JSON from `///` doc comments. `--check` fails CI when a public item is undocumented.
-- **[blood-pkg-index](https://github.com/drunk-kraken/blood-pkg-index)**: searchable index of first-party and community Blood packages, with the exact `blood pkg add` command for each.
+- **[blood-pkg-index](https://github.com/drunk-kraken/blood-harbor) (Blood Harbor)**: searchable index of first-party and community Blood packages, with the exact `blood pkg add` command for each.
 - **[blood-deploy-templates](https://github.com/drunk-kraken/blood-deploy-templates)**: Docker image, Fly.io config, static WebAssembly site for Vercel, and a GitHub Actions workflow for Blood.
 - **[blood-tui-starter](https://github.com/drunk-kraken/blood-tui-starter)**: terminal task list on the `tui` package, with headless tests.
 - **[blood-snippets](https://github.com/drunk-kraken/blood-snippets)**: 17 editor snippets for VS Code, Cursor and Neovim.
