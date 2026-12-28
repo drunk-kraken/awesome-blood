@@ -2,6 +2,8 @@
 
 **by The Drunk Kraken**
 
+**Website:** [Blood by Example](https://drunk-kraken.github.io/blood-by-example/): 37 tested Blood examples and 5 tutorials.
+
 A curated, practical map for people learning [Blood](https://github.com/anomalyco/blood), Anomaly's new systems programming language. Official links first, then free tested examples, a free rules file for coding agents, and a free docs search server for AI tools.
 
 > **Unofficial. Not affiliated with Anomaly or the Blood team.** Blood is MIT-licensed by its authors.
@@ -83,7 +85,8 @@ Know a good Blood resource? Open an issue or a pull request.
 
 - **[AGENTS.md Lite](free/AGENTS.md)**: short Blood rules for coding agents (Claude Code, Cursor, opencode, Codex and others). Copy it to the root of your Blood project as `AGENTS.md` so your agent stops writing Rust-flavored Blood. Also available on [Whop](https://whop.com/checkout/plan_YLwKF7F8r0CVO) at no cost.
 - **[blood-docs-mcp](mcp/)**: a free, dependency-free MCP server (Node.js 18+, stdio, MIT) that lets your AI agent search the free tested examples and the rules file instead of guessing Blood syntax. Install instructions for Claude, Cursor and opencode are in [mcp/README.md](mcp/README.md).
-- **[Blood by Example](examples/)**: 15 free tested example pages, listed below.
+- **[Blood by Example](https://drunk-kraken.github.io/blood-by-example/)**: the website, with 37 tested example pages and 5 tutorials.
+- **[Blood by Example examples in this repo](examples/)**: 15 free tested example pages, listed below.
 
 ## Blood by Example: free examples
 
