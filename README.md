@@ -4,6 +4,8 @@
 
 **Website:** [Blood by Example](https://drunk-kraken.github.io/blood-by-example/): 37 tested Blood examples and 5 tutorials.
 
+**Guides:** [Blood Harbor Guides](https://drunk-kraken.github.io/blood-harbor/guides/): unofficial step-by-step guides to install Blood, write your first program, set up your editor and compare Blood with Rust, Go and Zig.
+
 A curated, practical map for people learning [Blood](https://github.com/anomalyco/blood), Anomaly's new systems programming language. Official links first, then free tested examples, a free rules file for coding agents, and a free docs search server for AI tools.
 
 > **Unofficial. Not affiliated with Anomaly or the Blood team.** Blood is MIT-licensed by its authors.
