@@ -80,6 +80,7 @@ The full free list is in [free/AGENTS.md](free/AGENTS.md).
 - [ij-blood](https://github.com/jonnyzzz/ij-blood): Blood support for IntelliJ-based IDEs.
 - [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood): a larger catalog of community packages and apps.
 - [Benchmarks](https://github.com/anomalyco/blood-benchmarks).
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds): community library for nonblocking TCP and bounded parallel work, tested with Blood 0.0.28.
 
 Know a good Blood resource? Open an issue or a pull request.
 
